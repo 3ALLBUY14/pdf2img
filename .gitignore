@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# 打包中间产物与本地构建输出（EXE 通过 GitHub Release 分发）
+打包/build/
+打包/spec/
+打包/dist/
+
+# 系统文件
+Thumbs.db
+.DS_Store
